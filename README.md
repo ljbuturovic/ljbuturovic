@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+[![AI-Atlas](https://getaiatlas.com/api/badge/ljbuturovic)](https://getaiatlas.com/u/ljbuturovic)
+
 <!--
 **ljbuturovic/ljbuturovic** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
